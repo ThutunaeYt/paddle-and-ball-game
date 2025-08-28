@@ -1,0 +1,57 @@
+body{
+    background-color: rgb(0, 0, 85);
+}
+#container{
+    height: 500px;
+    width: 600px;
+    background-color: black;
+    margin-top: 8%;
+    margin-left: 27%;
+    overflow: hidden;
+    position: relative;
+}
+#ball{
+    width:30px;
+    height: 30px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+#base{
+    height: 20px;
+    width: 60px;
+    background: white;
+    position:absolute;
+    bottom: 0;
+    left: 250px;
+}
+
+#hole{
+    position: absolute;
+    width: 60px;
+    height: 20px;
+    border-radius: 50%;
+    background-color: red;
+    left: 150px;
+    z-index: 2;
+}
+
+#pause  {
+  font-size: 20px;
+  margin-right: 5px;
+  color: red;
+}
+
+#timer{
+    height: 40px;
+    width: 250px;
+    background-color: wheat;
+    margin-left: 40%;
+}
+#o{
+padding-left: 50%;
+padding-top: 50%;
+}
